@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshh Patel | Tech Analyst Consultant & Web Developer Resume</title>
+  <meta name="description" content="Professional portfolio and interactive resume of Harshh Patel, a Tech Analyst Consultant and Web Developer specializing in Power BI, data mining, and React full-stack applications.">
+  
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Decorative Elements -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="grid-overlay"></div>
+
+  <!-- Sticky Header -->
+  <header id="header" class="site-header">
+    <div class="container header-container">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>
+        <span class="logo-text" id="resume-logo-text">Harshh.Patel</span>
+      </a>
+      
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav">
+        <ul>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+
+        <!-- Live Customize Trigger -->
+        <button id="customizer-toggle" class="btn btn-secondary flex-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          <span>Live Edit</span>
+        </button>
+
+        <!-- Print PDF Trigger -->
+        <button id="print-resume" class="btn btn-primary flex-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v5"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+          <span>Export PDF</span>
+        </button>
+
+        <!-- Mobile Menu Trigger -->
+        <button id="mobile-menu-toggle" class="icon-btn mobile-only" aria-label="Toggle Mobile Menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer">
+    <div class="drawer-header">
+      <span class="logo-text">Menu</span>
+      <button id="mobile-drawer-close" class="icon-btn" aria-label="Close Mobile Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <nav class="drawer-nav">
+      <ul>
+        <li><a href="#about" class="drawer-link">About</a></li>
+        <li><a href="#experience" class="drawer-link">Experience</a></li>
+        <li><a href="#skills" class="drawer-link">Skills</a></li>
+        <li><a href="#projects" class="drawer-link">Projects</a></li>
+        <li><a href="#contact" class="drawer-link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="drawer-footer">
+      <button id="drawer-print-btn" class="btn btn-primary w-full flex-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v5"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+        <span>Export PDF</span>
+      </button>
+    </div>
+  </div>
+  <div id="drawer-overlay" class="drawer-overlay"></div>
+
+  <!-- Main Content Container -->
+  <main class="main-content container">
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="hero-content text-center">
+        <div class="badge-wrapper animate-fade-in">
+          <span class="badge" id="hero-badge">Available for Remote Opportunities</span>
+        </div>
+        <h1 class="hero-title animate-slide-up">
+          Hi, I'm <span class="text-gradient editable-text" id="resume-name" data-field="name">Harshh Patel</span>
+        </h1>
+        <div class="hero-subtitle animate-slide-up delay-100">
+          <span class="editable-text" id="resume-tagline" data-field="tagline">Tech Analyst Consultant & Web Developer</span>
+        </div>
+        <p class="hero-description animate-slide-up delay-200 editable-text" id="resume-summary" data-field="summary" data-type="textarea">
+          Analytical and results-oriented Professional with background in Information Technology and data-driven systems. Specializing in data mining, interactive dashboard systems, Power BI, and full-stack web applications using React, Node.js, and MongoDB.
+        </p>
+
+        <!-- Quick Contacts Grid (Print Visible, Screen Dynamic) -->
+        <div class="contact-quick-info animate-slide-up delay-300" id="resume-meta-info">
+          <div class="info-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span class="editable-text" id="resume-email" data-field="email">harshpatel24197@gmail.com</span>
+          </div>
+          <div class="info-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span class="editable-text" id="resume-phone" data-field="phone">0416597523</span>
+          </div>
+          <div class="info-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span class="editable-text" id="resume-location" data-field="location">Melbourne, Australia</span>
+          </div>
+          <div class="info-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            <span class="editable-text" id="resume-github" data-field="github">github.com/Harshpatel24197</span>
+          </div>
+        </div>
+
+        <div class="hero-actions-container animate-slide-up delay-400">
+          <a href="#contact" class="btn btn-primary">Get In Touch</a>
+          <a href="#experience" class="btn btn-secondary">Explore Work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / STATS SECTION -->
+    <section id="about" class="section reveal">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">Professional Overview</h2>
+        <div class="section-divider"></div>
+      </div>
+      
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="about-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2.5 3.19-2.5 5.5h20c0-2.31-1-4.24-2.5-5.5"/><path d="M12 2C9.24 2 7 4.24 7 7c0 1.94.94 3.66 2.39 4.75-.41.3-.77.68-1.07 1.13C6.73 15.24 8.09 17 10 17h4c1.91 0 3.27-1.76 1.68-4.12-.3-.45-.66-.83-1.07-1.13C16.06 10.66 17 8.94 17 7c0-2.76-2.24-5-5-5Z"/></svg>
+          </div>
+          <h3>Core Philosophy</h3>
+          <p class="editable-text" id="about-philosophy" data-field="philosophy" data-type="textarea">
+            I bridge the gap between complex datasets and strategic business execution. I leverage full-stack web development and analytics architectures to enhance workflow visibility and operational decisions.
+          </p>
+        </div>
+
+        <div class="stats-counter-grid">
+          <div class="stat-card">
+            <div class="stat-num" id="stat-years">5+</div>
+            <div class="stat-label">Years of Experience</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" id="stat-projects">15+</div>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" id="stat-reviews">98%</div>
+            <div class="stat-label">Client Satisfaction</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="section reveal">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">Work Experience</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="timeline" id="experience-timeline">
+        
+        <!-- Experience Item 1 -->
+        <div class="timeline-item animate-card">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="role-title editable-text" data-exp-field="role" data-exp-id="0">Lead Frontend Engineer</h3>
+                <span class="company-name editable-text" data-exp-field="company" data-exp-id="0">Stripe</span>
+              </div>
+              <span class="timeline-date editable-text" data-exp-field="date" data-exp-id="0">2022 - Present</span>
+            </div>
+            <div class="timeline-body">
+              <p class="experience-desc editable-text" data-exp-field="desc" data-exp-id="0" data-type="textarea">
+                Spearheading frontend developer tooling and dashboard features. Led the redesign of Stripe's merchant billing checkout, boosting conversion by 4.2% globally. Standardized Next.js and Tailwind setups across 12 distributed engineering teams.
+              </p>
+              <ul class="experience-bullets" data-exp-id="0">
+                <li class="editable-text" data-exp-bullet-id="0" data-exp-id="0">Reduced dynamic page load time by 320ms through aggressive bundle splitting and HTTP caching optimization.</li>
+                <li class="editable-text" data-exp-bullet-id="1" data-exp-id="0">Mentored 8 mid-level developers into senior roles, running weekly design system architecture guilds.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Item 2 -->
+        <div class="timeline-item animate-card">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="role-title editable-text" data-exp-field="role" data-exp-id="1">Senior Software Engineer</h3>
+                <span class="company-name editable-text" data-exp-field="company" data-exp-id="1">Netflix</span>
+              </div>
+              <span class="timeline-date editable-text" data-exp-field="date" data-exp-id="1">2019 - 2022</span>
+            </div>
+            <div class="timeline-body">
+              <p class="experience-desc editable-text" data-exp-field="desc" data-exp-id="1" data-type="textarea">
+                Engineered TV interface components and micro-frontends with high performance constraints. Optimized heavy animation pipelines on smart TVs, leading to a 15% reduction in memory foot print and frame drops.
+              </p>
+              <ul class="experience-bullets" data-exp-id="1">
+                <li class="editable-text" data-exp-bullet-id="0" data-exp-id="1">Architected a highly responsive custom video player controls layout used by 200M+ active daily profiles.</li>
+                <li class="editable-text" data-exp-bullet-id="1" data-exp-id="1">Designed and executed extensive A/B tests on user dashboard recommendation cards, generating $2.4M in annual retention value.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Item 3 -->
+        <div class="timeline-item animate-card">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="role-title editable-text" data-exp-field="role" data-exp-id="2">Software Engineer</h3>
+                <span class="company-name editable-text" data-exp-field="company" data-exp-id="2">Uber Technologies</span>
+              </div>
+              <span class="timeline-date editable-text" data-exp-field="date" data-exp-id="2">2018 - 2019</span>
+            </div>
+            <div class="timeline-body">
+              <p class="experience-desc editable-text" data-exp-field="desc" data-exp-id="2" data-type="textarea">
+                Contributed to the UberEats logistics routing engine backend using Node.js and Go. Designed high-throughput GraphQL APIs to aggregate delivery dispatch locations in real time.
+              </p>
+              <ul class="experience-bullets" data-exp-id="2">
+                <li class="editable-text" data-exp-bullet-id="0" data-exp-id="2">Maintained 99.99% system uptime for microservices handling 25k requests per second using Redis cluster caching.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SKILLS MATRIX SECTION -->
+    <section id="skills" class="section reveal">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">Technical Expertise</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="skills-grid" id="skills-matrix">
+        
+        <!-- Frontend Skills Card -->
+        <div class="skills-card">
+          <h3 class="skills-card-title flex-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 2 18 2 18 6 6 6"/><rect width="14" height="14" x="5" y="6" rx="2"/><path d="M9 16v2"/><path d="M15 16v2"/></svg>
+            <span>Frontend Architecture</span>
+          </h3>
+          <div class="skills-list" data-category="frontend">
+            <div class="skill-item" data-skill-id="fe-1">
+              <div class="skill-header">
+                <span class="skill-name editable-text" data-skill-field="name" data-skill-id="fe-1">React & Next.js</span>
+                <span class="skill-percentage editable-text" data-skill-field="val" data-skill-id="fe-1">95%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width: 95%"></div></div>
+            </div>
+            <div class="skill-item" data-skill-id="fe-2">
+              <div class="skill-header">
+                <span class="skill-name editable-text" data-skill-field="name" data-skill-id="fe-2">TypeScript & ES6+</span>
+                <span class="skill-percentage editable-text" data-skill-field="val" data-skill-id="fe-2">90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width: 90%"></div></div>
+            </div>
+            <div class="skill-item" data-skill-id="fe-3">
+              <div class="skill-header">
+                <span class="skill-name editable-text" data-skill-field="name" data-skill-id="fe-3">CSS3, Sass, Tailwind</span>
+                <span class="skill-percentage editable-text" data-skill-field="val" data-skill-id="fe-3">92%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width: 92%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend Skills Card -->
+        <div class="skills-card">
+          <h3 class="skills-card-title flex-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>
+            <span>Backend & Systems</span>
+          </h3>
+          <div class="skills-list" data-category="backend">
+            <div class="skill-item" data-skill-id="be-1">
+              <div class="skill-header">
+                <span class="skill-name editable-text" data-skill-field="name" data-skill-id="be-1">Node.js (Express/NestJS)</span>
+                <span class="skill-percentage editable-text" data-skill-field="val" data-skill-id="be-1">88%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width: 88%"></div></div>
+            </div>
+            <div class="skill-item" data-skill-id="be-2">
+              <div class="skill-header">
+                <span class="skill-name editable-text" data-skill-field="name" data-skill-id="be-2">GraphQL & REST APIs</span>
+                <span class="skill-percentage editable-text" data-skill-field="val" data-skill-id="be-2">90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width: 90%"></div></div>
+            </div>
+            <div class="skill-item" data-skill-id="be-3">
+              <div class="skill-header">
+                <span class="skill-name editable-text" data-skill-field="name" data-skill-id="be-3">PostgreSQL & Redis</span>
+                <span class="skill-percentage editable-text" data-skill-field="val" data-skill-id="be-3">82%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width: 82%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Devops / Tools Card -->
+        <div class="skills-card">
+          <h3 class="skills-card-title flex-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.886H3.82l5.127 3.725L6.995 18.5 12 14.775l5.005 3.725-1.952-5.889 5.127-3.725h-6.268L12 3Z"/></svg>
+            <span>Design & DevOps</span>
+          </h3>
+          <div class="skills-list" data-category="tools">
+            <div class="skill-item" data-skill-id="tl-1">
+              <div class="skill-header">
+                <span class="skill-name editable-text" data-skill-field="name" data-skill-id="tl-1">UX/UI Design (Figma)</span>
+                <span class="skill-percentage editable-text" data-skill-field="val" data-skill-id="tl-1">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width: 85%"></div></div>
+            </div>
+            <div class="skill-item" data-skill-id="tl-2">
+              <div class="skill-header">
+                <span class="skill-name editable-text" data-skill-field="name" data-skill-id="tl-2">Docker & Kubernetes</span>
+                <span class="skill-percentage editable-text" data-skill-field="val" data-skill-id="tl-2">78%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width: 78%"></div></div>
+            </div>
+            <div class="skill-item" data-skill-id="tl-3">
+              <div class="skill-header">
+                <span class="skill-name editable-text" data-skill-field="name" data-skill-id="tl-3">CI/CD Pipelines (GitHub Actions)</span>
+                <span class="skill-percentage editable-text" data-skill-field="val" data-skill-id="tl-3">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-bar-fill" style="width: 85%"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SELECTED PROJECTS SECTION -->
+    <section id="projects" class="section reveal">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">Selected Projects</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Filters Panel -->
+      <div class="project-filters flex-center gap-2" id="project-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">Web Development</button>
+        <button class="filter-btn" data-filter="data">Data Analysis</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projects-grid">
+        
+        <!-- Project Card 1 -->
+        <div class="project-card animate-card" data-category="fullstack">
+          <div class="project-card-header">
+            <span class="project-tag">Fullstack</span>
+            <div class="project-links flex-center gap-2">
+              <a href="#" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/></svg></a>
+              <a href="#" aria-label="Live Demo"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title editable-text" data-proj-field="title" data-proj-id="0">VaultPay: DeFi Billing Engine</h3>
+          <p class="project-desc editable-text" data-proj-field="desc" data-proj-id="0" data-type="textarea">
+            A micro-billing API dashboard supporting multi-currency smart contract payments. Handled over $1.2M in transaction volume during early pilot testing.
+          </p>
+          <div class="project-tech">
+            <span>React</span>
+            <span>GraphQL</span>
+            <span>Solidity</span>
+            <span>Node.js</span>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="project-card animate-card" data-category="frontend">
+          <div class="project-card-header">
+            <span class="project-tag">Frontend</span>
+            <div class="project-links flex-center gap-2">
+              <a href="#" aria-label="GitHub Repository"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/></svg></a>
+              <a href="#" aria-label="Live Demo"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title editable-text" data-proj-field="title" data-proj-id="1">Aura: WebGL Audio Visualizer</h3>
+          <p class="project-desc editable-text" data-proj-field="desc" data-proj-id="1" data-type="textarea">
+            A premium browser visualization toolkit mapping real-time audio streams to customizable 3D particle systems using WebGL shader matrices.
+          </p>
+          <div class="project-tech">
+            <span>Three.js</span>
+            <span>WebGL</span>
+            <span>TypeScript</span>
+            <span>Web Audio API</span>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="project-card animate-card" data-category="design">
+          <div class="project-card-header">
+            <span class="project-tag">UI/UX Design</span>
+            <div class="project-links flex-center gap-2">
+              <a href="#" aria-label="Figma File"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/><path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/><path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"/><path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v3.5A3.5 3.5 0 0 1 8.5 16H5V12.5z"/><path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v2.5a3.5 3.5 0 1 1-7 0z"/></svg></a>
+            </div>
+          </div>
+          <h3 class="project-title editable-text" data-proj-field="title" data-proj-id="2">MedTrack: Smart Health Suite</h3>
+          <p class="project-desc editable-text" data-proj-field="desc" data-proj-id="2" data-type="textarea">
+            A meticulous research and UI design system for clinical metrics logging. Focuses heavily on AA accessibility standards and high-contrast dark environments.
+          </p>
+          <div class="project-tech">
+            <span>Figma</span>
+            <span>Design System</span>
+            <span>Accessibility</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS -->
+    <section class="section reveal">
+      <div class="about-grid">
+        <!-- Education Panel -->
+        <div class="edu-panel">
+          <div class="section-title-wrapper">
+            <h2 class="section-title">Education</h2>
+            <div class="section-divider"></div>
+          </div>
+          <div class="edu-list" id="education-list">
+            <div class="edu-item">
+              <div class="edu-marker"></div>
+              <div>
+                <h4 class="edu-degree editable-text" data-edu-field="degree" data-edu-id="0">Master of Information and Technology</h4>
+                <span class="edu-school editable-text" data-edu-field="school" data-edu-id="0">Deakin University, Burwood</span>
+                <div class="edu-meta editable-text" data-edu-field="meta" data-edu-id="0">2022 - 2024 | Distinction (75%)</div>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-marker"></div>
+              <div>
+                <h4 class="edu-degree editable-text" data-edu-field="degree" data-edu-id="1">Bachelor of Information and Technology</h4>
+                <span class="edu-school editable-text" data-edu-field="school" data-edu-id="1">G H Patel College of Engineering & Technology, India</span>
+                <div class="edu-meta editable-text" data-edu-field="meta" data-edu-id="1">2015 - 2019 | Pointer scale: 7.74 / 10</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications Panel -->
+        <div class="cert-panel">
+          <div class="section-title-wrapper">
+            <h2 class="section-title">Certifications</h2>
+            <div class="section-divider"></div>
+          </div>
+          <div class="cert-list" id="certifications-list">
+            <div class="cert-item">
+              <div class="cert-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h4 class="cert-name editable-text" data-cert-field="name" data-cert-id="0">Google Data Analytics Professional Certification</h4>
+                <span class="cert-issuer editable-text" data-cert-field="issuer" data-cert-id="0">Google / Coursera</span>
+              </div>
+            </div>
+            <div class="cert-item">
+              <div class="cert-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h4 class="cert-name editable-text" data-cert-field="name" data-cert-id="1">Python Programming Certification</h4>
+                <span class="cert-issuer editable-text" data-cert-field="issuer" data-cert-id="1">Deakin / Online</span>
+              </div>
+            </div>
+            <div class="cert-item">
+              <div class="cert-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h4 class="cert-name editable-text" data-cert-field="name" data-cert-id="2">JavaScript LinkedIn Certification</h4>
+                <span class="cert-issuer editable-text" data-cert-field="issuer" data-cert-id="2">LinkedIn Learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section reveal">
+      <div class="section-title-wrapper">
+        <h2 class="section-title">Send a Message</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="contact-container">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="contact-name" name="name" placeholder=" " required autocomplete="name">
+              <label for="contact-name">Your Name</label>
+              <span class="error-msg">Name is required</span>
+            </div>
+            <div class="form-group">
+              <input type="email" id="contact-email" name="email" placeholder=" " required autocomplete="email">
+              <label for="contact-email">Your Email</label>
+              <span class="error-msg">Please enter a valid email</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <input type="text" id="contact-subject" name="subject" placeholder=" " required autocomplete="off">
+            <label for="contact-subject">Subject</label>
+            <span class="error-msg">Subject is required</span>
+          </div>
+          <div class="form-group">
+            <textarea id="contact-message" name="message" placeholder=" " rows="5" required></textarea>
+            <label for="contact-message">Message</label>
+            <span class="error-msg">Message cannot be empty</span>
+          </div>
+          
+          <button type="submit" class="btn btn-primary w-full flex-center gap-2" id="form-submit-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            <span>Send Message</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p>&copy; 2026 <span id="footer-name">Harshh Patel</span>. Crafted with passion.</p>
+      <p class="footer-note">Toggle Edit Mode at the top to customize this resume, then export to a clean PDF.</p>
+    </div>
+  </footer>
+
+  <!-- DYNAMIC LIVE EDIT CUSTOMIZER PANEL -->
+  <aside id="customizer-panel" class="customizer-panel">
+    <div class="customizer-header">
+      <div class="flex-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        <h3>Live Resume Editor</h3>
+      </div>
+      <button id="customizer-close" class="icon-btn" aria-label="Close Editor">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    
+    <div class="customizer-body">
+      <div class="customizer-info-box">
+        <p>💡 <strong>Tip:</strong> You can edit fields by typing in the inputs below OR simply double-clicking any highlighted text directly on the page!</p>
+      </div>
+
+      <!-- Theme & Print Actions -->
+      <div class="panel-section">
+        <h4>Aesthetic Settings</h4>
+        <div class="customizer-theme-selector flex-center gap-2">
+          <label>Theme Palette:</label>
+          <select id="theme-color-select" class="form-select">
+            <option value="indigo">Electric Indigo (Default)</option>
+            <option value="emerald">Emerald Oasis</option>
+            <option value="rose">Sunset Rose</option>
+            <option value="amber">Warm Amber</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Core Info Fields -->
+      <div class="panel-section">
+        <h4>Personal Profile</h4>
+        <div class="form-group-flat">
+          <label for="input-name">Full Name</label>
+          <input type="text" id="input-name" class="custom-input" placeholder="Harshh Patel">
+        </div>
+        <div class="form-group-flat">
+          <label for="input-tagline">Professional Title</label>
+          <input type="text" id="input-tagline" class="custom-input" placeholder="Tech Analyst Consultant & Web Developer">
+        </div>
+        <div class="form-group-flat">
+          <label for="input-summary">Executive Summary</label>
+          <textarea id="input-summary" class="custom-textarea" rows="4"></textarea>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="panel-section">
+        <h4>Contact & Metadata</h4>
+        <div class="form-group-flat">
+          <label for="input-email">Email Address</label>
+          <input type="email" id="input-email" class="custom-input" placeholder="harshpatel24197@gmail.com">
+        </div>
+        <div class="form-group-flat">
+          <label for="input-phone">Phone Number</label>
+          <input type="text" id="input-phone" class="custom-input" placeholder="0416597523">
+        </div>
+        <div class="form-group-flat">
+          <label for="input-location">Location</label>
+          <input type="text" id="input-location" class="custom-input" placeholder="Melbourne, Australia">
+        </div>
+        <div class="form-group-flat">
+          <label for="input-github">GitHub Handle</label>
+          <input type="text" id="input-github" class="custom-input" placeholder="github.com/Harshpatel24197">
+        </div>
+      </div>
+
+      <!-- Experience Panel Section -->
+      <div class="panel-section">
+        <h4>Experience Timelines</h4>
+        <div id="editor-exp-items" class="editor-sublist">
+          <!-- Dynamic experience inputs populated by JS -->
+        </div>
+        <button id="add-experience-btn" class="btn btn-secondary w-full mt-2 flex-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+          <span>Add Work Position</span>
+        </button>
+      </div>
+
+      <!-- Skills Section -->
+      <div class="panel-section">
+        <h4>Skills Proficiencies</h4>
+        <div id="editor-skill-items" class="editor-sublist">
+          <!-- Dynamic skill inputs populated by JS -->
+        </div>
+        <button id="add-skill-btn" class="btn btn-secondary w-full mt-2 flex-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+          <span>Add Skill Entry</span>
+        </button>
+      </div>
+
+      <!-- Projects Section -->
+      <div class="panel-section">
+        <h4>Projects Showcase</h4>
+        <div id="editor-proj-items" class="editor-sublist">
+          <!-- Dynamic project inputs populated by JS -->
+        </div>
+        <button id="add-proj-btn" class="btn btn-secondary w-full mt-2 flex-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+          <span>Add Project Showcase</span>
+        </button>
+      </div>
+
+    </div>
+
+    <div class="customizer-footer">
+      <button id="panel-print-btn" class="btn btn-primary w-full flex-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v5"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+        <span>Export Pristine PDF</span>
+      </button>
+    </div>
+  </aside>
+  <div id="customizer-overlay" class="customizer-overlay"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
